@@ -1,0 +1,24 @@
+# .gitignore
+
+# Build directories
+build/
+cmake-build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+.ninja_deps
+.ninja_log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# JUCE generated files
+JuceLibraryCode/
